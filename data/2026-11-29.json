@@ -4554,9 +4554,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 98 → 97; ttfb_mean 217.9 → 221.4; pages_crawled 140 → 141; words_total 317896 → 319517; orphans 0; thin_pages 10; images_without_alt 0.",
-  "en": "health 98 → 97; ttfb_mean 217.9 → 221.4; pages_crawled 140 → 141; words_total 317896 → 319517; orphans 0; thin_pages 10; images_without_alt 0.",
-  "by": "template"
+  "vi": "Điểm sức khoẻ giảm nhẹ từ 98 xuống 97, do crawlability (97→96) và structured data (98→97) cùng hạ 1 điểm. TTFB trung bình tăng từ 217,9 lên 221,4 ms, số trang quét lên 141. Vẫn còn 10 trang mỏng, /articles/3d-rendering-company-melbourne trả về 308, và /start-interactive chưa có schema.",
+  "en": "Health slipped from 98 to 97 as crawlability (97→96) and structured data (98→97) each lost a point. Mean TTFB rose from 217.9 to 221.4 ms and 141 pages were crawled. There are still 10 thin pages, /articles/3d-rendering-company-melbourne returns a 308, and /start-interactive has no schema.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Website vẫn khoẻ (97/100) nhưng giảm nhẹ ở crawlability và structured data.",
+  "verdict_en": "The site is still healthy (97/100) but dipped slightly on crawlability and structured data.",
+  "actions_vi": [
+   "Sửa link nội bộ trỏ tới /articles/3d-rendering-company-melbourne (308) thành URL đích cuối.",
+   "Thêm schema cho /start-interactive để kéo structured data về 98.",
+   "Bổ sung nội dung cho 10 trang mỏng, và đưa /articles/building-variation-costs-australia vào sitemap."
+  ],
+  "actions_en": [
+   "Point internal links at the final URL instead of /articles/3d-rendering-company-melbourne (308).",
+   "Add schema to /start-interactive to bring structured data back to 98.",
+   "Expand the 10 thin pages, and add /articles/building-variation-costs-australia to the sitemap."
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4607,5 +4620,5 @@
    }
   }
  },
- "score_rationale": "health 98 → 97; ttfb_mean 217.9 → 221.4; pages_crawled 140 → 141; words_total 317896 → 319517; orphans 0; thin_pages 10; images_without_alt 0."
+ "score_rationale": "Health slipped from 98 to 97 as crawlability (97→96) and structured data (98→97) each lost a point. Mean TTFB rose from 217.9 to 221.4 ms and 141 pages were crawled. There are still 10 thin pages, /articles/3d-rendering-company-melbourne returns a 308, and /start-interactive has no schema."
 }
