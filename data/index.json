@@ -638,8 +638,8 @@
    "date": "2026-12-01",
    "data": "data/2026-12-01.json",
    "report": "archive/2026-12-01.html",
-   "label_vi": "Health 97 · 141 trang · TTFB TB 224 ms",
-   "label_en": "Health 97 · 141 pages · mean TTFB 224 ms"
+   "label_vi": "Sức khoẻ 97, TTFB nhanh hơn, còn 11 lỗi Ahrefs",
+   "label_en": "Health 97, faster TTFB, 11 Ahrefs errors remain"
   }
  ]
 }
