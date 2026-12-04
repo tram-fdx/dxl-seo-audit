@@ -4,10 +4,10 @@
  "crawl": "Automated crawl (GitHub Actions, pipeline v1) on 2026-12-04 UTC",
  "method": "Sequential urllib fetch of every sitemap URL, 15 s timeout. TTFB = time to response headers. Sub-scores use fixed formulas (see pipeline README), not manual judgement.",
  "health": 97,
- "raw_score": 96.7,
+ "raw_score": 97.4,
  "sub_scores": {
   "crawlability": 96,
-  "performance": 96,
+  "performance": 99,
   "structured_data": 97,
   "onpage": 99,
   "content": 96
@@ -56,36 +56,36 @@
   "bytes": 430
  },
  "ttfb_ms": {
-  "all": 289.5,
-  "median": 278,
-  "core": 319.0,
-  "articles": 285.9,
-  "projects": 280.3,
-  "min": 258,
-  "max": 450,
+  "all": 218.5,
+  "median": 202,
+  "core": 262.2,
+  "articles": 213.1,
+  "projects": 208.0,
+  "min": 186,
+  "max": 395,
   "under_1s": 140,
   "1s_to_3s": 0,
   "over_3s": 0,
   "slowest": [
    {
-    "url": "/articles/custom-staircase-oak-brass-glass",
-    "ms": 450
-   },
-   {
     "url": "/articles",
-    "ms": 445
+    "ms": 395
    },
    {
-    "url": "/about",
-    "ms": 392
+    "url": "/articles/3d-rendering-adelaide-upgrade",
+    "ms": 378
    },
    {
-    "url": "/articles/3d-vs-2d-floor-plan-off-the-plan",
-    "ms": 382
+    "url": "/articles/architectural-rendering-melbourne-pre-construction-planning",
+    "ms": 340
    },
    {
     "url": "/",
-    "ms": 366
+    "ms": 332
+   },
+   {
+    "url": "/about",
+    "ms": 331
    }
   ]
  },
@@ -156,7 +156,7 @@
    "url": "/",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 366,
+   "ttfb_ms": 332,
    "words": 1596,
    "schema_blocks": 1,
    "schema_types": [
@@ -188,7 +188,7 @@
    "url": "/about",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 392,
+   "ttfb_ms": 331,
    "words": 437,
    "schema_blocks": 1,
    "schema_types": [
@@ -213,7 +213,7 @@
    "url": "/apply",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 358,
+   "ttfb_ms": 311,
    "words": 518,
    "schema_blocks": 1,
    "schema_types": [
@@ -242,7 +242,7 @@
    "url": "/articles",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 445,
+   "ttfb_ms": 395,
    "words": 1319,
    "schema_blocks": 1,
    "schema_types": [
@@ -269,7 +269,7 @@
    "url": "/articles/3d-floor-plan-melbourne-home-design-clarity",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 345,
+   "ttfb_ms": 222,
    "words": 1909,
    "schema_blocks": 4,
    "schema_types": [
@@ -301,7 +301,7 @@
    "url": "/articles/3d-house-design-guide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 304,
+   "ttfb_ms": 289,
    "words": 2121,
    "schema_blocks": 4,
    "schema_types": [
@@ -333,7 +333,7 @@
    "url": "/articles/3d-rendering-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 303,
+   "ttfb_ms": 257,
    "words": 3732,
    "schema_blocks": 4,
    "schema_types": [
@@ -365,7 +365,7 @@
    "url": "/articles/3d-rendering-adelaide-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 314,
+   "ttfb_ms": 378,
    "words": 3873,
    "schema_blocks": 4,
    "schema_types": [
@@ -397,7 +397,7 @@
    "url": "/articles/3d-rendering-brief-checklist-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 302,
+   "ttfb_ms": 295,
    "words": 2171,
    "schema_blocks": 4,
    "schema_types": [
@@ -429,7 +429,7 @@
    "url": "/articles/3d-rendering-brisbane",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 350,
+   "ttfb_ms": 215,
    "words": 3307,
    "schema_blocks": 4,
    "schema_types": [
@@ -461,7 +461,7 @@
    "url": "/articles/3d-rendering-brisbane-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 295,
+   "ttfb_ms": 241,
    "words": 3362,
    "schema_blocks": 4,
    "schema_types": [
@@ -493,7 +493,7 @@
    "url": "/articles/3d-rendering-company-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 307,
+   "ttfb_ms": 261,
    "words": 2632,
    "schema_blocks": 4,
    "schema_types": [
@@ -525,7 +525,7 @@
    "url": "/articles/3d-rendering-company-melbourne",
    "group": "articles",
    "status": 308,
-   "ttfb_ms": 255,
+   "ttfb_ms": 226,
    "words": 0,
    "schema_blocks": 0,
    "schema_types": [],
@@ -546,7 +546,7 @@
    "url": "/articles/3d-rendering-cost-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 310,
+   "ttfb_ms": 193,
    "words": 3437,
    "schema_blocks": 5,
    "schema_types": [
@@ -578,7 +578,7 @@
    "url": "/articles/3d-rendering-for-architects-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 300,
+   "ttfb_ms": 190,
    "words": 2272,
    "schema_blocks": 4,
    "schema_types": [
@@ -610,7 +610,7 @@
    "url": "/articles/3d-rendering-for-home-renovation-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 315,
+   "ttfb_ms": 200,
    "words": 2090,
    "schema_blocks": 4,
    "schema_types": [
@@ -642,7 +642,7 @@
    "url": "/articles/3d-rendering-melbourne-pre-construction-planning",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 317,
+   "ttfb_ms": 192,
    "words": 4396,
    "schema_blocks": 4,
    "schema_types": [
@@ -674,7 +674,7 @@
    "url": "/articles/3d-rendering-melbourne-pre-construction-planning-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 321,
+   "ttfb_ms": 251,
    "words": 4788,
    "schema_blocks": 4,
    "schema_types": [
@@ -706,7 +706,7 @@
    "url": "/articles/3d-rendering-perth",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 273,
+   "ttfb_ms": 196,
    "words": 3085,
    "schema_blocks": 4,
    "schema_types": [
@@ -738,7 +738,7 @@
    "url": "/articles/3d-rendering-services-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 336,
+   "ttfb_ms": 194,
    "words": 1817,
    "schema_blocks": 4,
    "schema_types": [
@@ -770,7 +770,7 @@
    "url": "/articles/3d-rendering-sydney",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 278,
+   "ttfb_ms": 239,
    "words": 3141,
    "schema_blocks": 4,
    "schema_types": [
@@ -802,7 +802,7 @@
    "url": "/articles/3d-rendering-vs-vr-walkthrough",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 362,
+   "ttfb_ms": 194,
    "words": 2491,
    "schema_blocks": 4,
    "schema_types": [
@@ -834,7 +834,7 @@
    "url": "/articles/3d-renders-for-builders-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 282,
+   "ttfb_ms": 255,
    "words": 2471,
    "schema_blocks": 4,
    "schema_types": [
@@ -866,7 +866,7 @@
    "url": "/articles/3d-renders-for-property-developers-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 330,
+   "ttfb_ms": 233,
    "words": 3019,
    "schema_blocks": 4,
    "schema_types": [
@@ -898,7 +898,7 @@
    "url": "/articles/3d-renders-for-property-developers-sydney",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 214,
    "words": 3198,
    "schema_blocks": 4,
    "schema_types": [
@@ -930,7 +930,7 @@
    "url": "/articles/3d-renders-for-property-developers-sydney-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 280,
+   "ttfb_ms": 216,
    "words": 3296,
    "schema_blocks": 4,
    "schema_types": [
@@ -962,7 +962,7 @@
    "url": "/articles/3d-renders-for-real-estate-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 321,
+   "ttfb_ms": 194,
    "words": 2979,
    "schema_blocks": 4,
    "schema_types": [
@@ -994,7 +994,7 @@
    "url": "/articles/3d-virtual-tour-off-the-plan-apartments",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 290,
+   "ttfb_ms": 201,
    "words": 3021,
    "schema_blocks": 4,
    "schema_types": [
@@ -1026,7 +1026,7 @@
    "url": "/articles/3d-vs-2d-floor-plan-off-the-plan",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 382,
+   "ttfb_ms": 213,
    "words": 2505,
    "schema_blocks": 4,
    "schema_types": [
@@ -1058,7 +1058,7 @@
    "url": "/articles/4d-construction-sequencing-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 354,
+   "ttfb_ms": 227,
    "words": 2329,
    "schema_blocks": 4,
    "schema_types": [
@@ -1090,7 +1090,7 @@
    "url": "/articles/6-benefits-of-using-vr-technology",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 337,
+   "ttfb_ms": 209,
    "words": 2195,
    "schema_blocks": 4,
    "schema_types": [
@@ -1122,7 +1122,7 @@
    "url": "/articles/apartment-rendering-community-developments",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 269,
+   "ttfb_ms": 206,
    "words": 3007,
    "schema_blocks": 4,
    "schema_types": [
@@ -1154,7 +1154,7 @@
    "url": "/articles/architectural-rendering-melbourne-pre-construction-planning",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 297,
+   "ttfb_ms": 340,
    "words": 2066,
    "schema_blocks": 4,
    "schema_types": [
@@ -1186,7 +1186,7 @@
    "url": "/articles/architectural-visualisation-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 280,
+   "ttfb_ms": 224,
    "words": 2529,
    "schema_blocks": 4,
    "schema_types": [
@@ -1218,7 +1218,7 @@
    "url": "/articles/architectural-visualisation-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 218,
    "words": 2709,
    "schema_blocks": 4,
    "schema_types": [
@@ -1250,7 +1250,7 @@
    "url": "/articles/architectural-visualisation-melbourne-project-decisions",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 272,
+   "ttfb_ms": 237,
    "words": 3634,
    "schema_blocks": 4,
    "schema_types": [
@@ -1282,7 +1282,7 @@
    "url": "/articles/bathroom-remodel-cost-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 269,
+   "ttfb_ms": 266,
    "words": 4090,
    "schema_blocks": 4,
    "schema_types": [
@@ -1314,7 +1314,7 @@
    "url": "/articles/before-you-sign-with-a-builder-checklist",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 292,
+   "ttfb_ms": 254,
    "words": 2235,
    "schema_blocks": 4,
    "schema_types": [
@@ -1346,7 +1346,7 @@
    "url": "/articles/best-practices-for-project-and-quality-management-in-2026",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 279,
+   "ttfb_ms": 282,
    "words": 2277,
    "schema_blocks": 4,
    "schema_types": [
@@ -1378,7 +1378,7 @@
    "url": "/articles/bim-3d-4d-5d-explained",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 271,
+   "ttfb_ms": 237,
    "words": 2360,
    "schema_blocks": 4,
    "schema_types": [
@@ -1410,7 +1410,7 @@
    "url": "/articles/bim-3d-from-design-to-site-in-2026",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 290,
+   "ttfb_ms": 296,
    "words": 2977,
    "schema_blocks": 4,
    "schema_types": [
@@ -1442,7 +1442,7 @@
    "url": "/articles/bim-australia-9-implementation-mistakes",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 298,
    "words": 2805,
    "schema_blocks": 4,
    "schema_types": [
@@ -1474,7 +1474,7 @@
    "url": "/articles/bim-for-architects-australia-in-custom-home-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 267,
+   "ttfb_ms": 232,
    "words": 2261,
    "schema_blocks": 4,
    "schema_types": [
@@ -1506,7 +1506,7 @@
    "url": "/articles/bim-vs-3d-rendering",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 271,
+   "ttfb_ms": 267,
    "words": 2591,
    "schema_blocks": 4,
    "schema_types": [
@@ -1538,7 +1538,7 @@
    "url": "/articles/boundary-fence-height-requirements",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 262,
+   "ttfb_ms": 208,
    "words": 2570,
    "schema_blocks": 4,
    "schema_types": [
@@ -1570,7 +1570,7 @@
    "url": "/articles/brisbane-custom-home-builders-checklist-for-clients",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 266,
+   "ttfb_ms": 203,
    "words": 2263,
    "schema_blocks": 4,
    "schema_types": [
@@ -1602,7 +1602,7 @@
    "url": "/articles/choosing-the-best-home-builder",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 298,
+   "ttfb_ms": 197,
    "words": 3027,
    "schema_blocks": 4,
    "schema_types": [
@@ -1634,7 +1634,7 @@
    "url": "/articles/construction-program-management-software",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 275,
+   "ttfb_ms": 193,
    "words": 1987,
    "schema_blocks": 4,
    "schema_types": [
@@ -1666,7 +1666,7 @@
    "url": "/articles/construction-programme-visualisation",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 276,
+   "ttfb_ms": 194,
    "words": 2127,
    "schema_blocks": 4,
    "schema_types": [
@@ -1698,7 +1698,7 @@
    "url": "/articles/contemporary-houses-a-practical-guide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 275,
+   "ttfb_ms": 199,
    "words": 2009,
    "schema_blocks": 4,
    "schema_types": [
@@ -1730,7 +1730,7 @@
    "url": "/articles/contemporary-houses-a-practical-guide-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 249,
    "words": 2156,
    "schema_blocks": 4,
    "schema_types": [
@@ -1762,7 +1762,7 @@
    "url": "/articles/custom-built-homes-melbourne-checklist",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 273,
+   "ttfb_ms": 190,
    "words": 1771,
    "schema_blocks": 4,
    "schema_types": [
@@ -1794,7 +1794,7 @@
    "url": "/articles/custom-home-builders-melbourne-3d-visualisation",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 276,
+   "ttfb_ms": 190,
    "words": 2010,
    "schema_blocks": 4,
    "schema_types": [
@@ -1826,7 +1826,7 @@
    "url": "/articles/custom-home-builders-melbourne-pre-build-clarity",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 324,
+   "ttfb_ms": 190,
    "words": 1916,
    "schema_blocks": 4,
    "schema_types": [
@@ -1858,7 +1858,7 @@
    "url": "/articles/custom-home-builders-sydney",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 302,
+   "ttfb_ms": 186,
    "words": 1719,
    "schema_blocks": 4,
    "schema_types": [
@@ -1890,7 +1890,7 @@
    "url": "/articles/custom-home-builders-vs-project-builders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 311,
+   "ttfb_ms": 190,
    "words": 4680,
    "schema_blocks": 4,
    "schema_types": [
@@ -1922,7 +1922,7 @@
    "url": "/articles/custom-home-selections-process-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 299,
+   "ttfb_ms": 188,
    "words": 1048,
    "schema_blocks": 3,
    "schema_types": [
@@ -1951,7 +1951,7 @@
    "url": "/articles/custom-home-visualisation-timeline",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 309,
+   "ttfb_ms": 192,
    "words": 2568,
    "schema_blocks": 4,
    "schema_types": [
@@ -1983,7 +1983,7 @@
    "url": "/articles/custom-living-spaces-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 287,
+   "ttfb_ms": 190,
    "words": 2466,
    "schema_blocks": 4,
    "schema_types": [
@@ -2015,7 +2015,7 @@
    "url": "/articles/custom-staircase-oak-brass-glass",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 450,
+   "ttfb_ms": 192,
    "words": 2491,
    "schema_blocks": 4,
    "schema_types": [
@@ -2047,7 +2047,7 @@
    "url": "/articles/development-application-3d-render",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 294,
+   "ttfb_ms": 196,
    "words": 2423,
    "schema_blocks": 4,
    "schema_types": [
@@ -2079,7 +2079,7 @@
    "url": "/articles/digital-twin-construction-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 289,
+   "ttfb_ms": 186,
    "words": 2228,
    "schema_blocks": 4,
    "schema_types": [
@@ -2111,7 +2111,7 @@
    "url": "/articles/duplex-house-design-in-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 292,
+   "ttfb_ms": 192,
    "words": 2208,
    "schema_blocks": 4,
    "schema_types": [
@@ -2143,7 +2143,7 @@
    "url": "/articles/garden-boundary-gate-fence-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 280,
+   "ttfb_ms": 195,
    "words": 2497,
    "schema_blocks": 4,
    "schema_types": [
@@ -2175,7 +2175,7 @@
    "url": "/articles/glass-pool-fence-compliance",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 266,
+   "ttfb_ms": 187,
    "words": 2466,
    "schema_blocks": 4,
    "schema_types": [
@@ -2207,7 +2207,7 @@
    "url": "/articles/home-cinema-cost-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 263,
+   "ttfb_ms": 192,
    "words": 2538,
    "schema_blocks": 4,
    "schema_types": [
@@ -2239,7 +2239,7 @@
    "url": "/articles/home-cinema-cost-australia-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 273,
+   "ttfb_ms": 191,
    "words": 2638,
    "schema_blocks": 3,
    "schema_types": [
@@ -2268,7 +2268,7 @@
    "url": "/articles/home-lift-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 269,
+   "ttfb_ms": 190,
    "words": 2506,
    "schema_blocks": 4,
    "schema_types": [
@@ -2300,7 +2300,7 @@
    "url": "/articles/house-renovation-3d-design-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 207,
    "words": 2267,
    "schema_blocks": 4,
    "schema_types": [
@@ -2332,7 +2332,7 @@
    "url": "/articles/house-renovation-3d-design-adelaide-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 263,
+   "ttfb_ms": 189,
    "words": 2378,
    "schema_blocks": 3,
    "schema_types": [
@@ -2361,7 +2361,7 @@
    "url": "/articles/house-renovation-3d-design-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 270,
+   "ttfb_ms": 192,
    "words": 2367,
    "schema_blocks": 4,
    "schema_types": [
@@ -2393,7 +2393,7 @@
    "url": "/articles/how-3d-configurators-increase-buyer-commitment",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 190,
    "words": 1553,
    "schema_blocks": 4,
    "schema_types": [
@@ -2425,7 +2425,7 @@
    "url": "/articles/how-3d-coordination-reduces-design-conflicts-before-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 192,
    "words": 2702,
    "schema_blocks": 4,
    "schema_types": [
@@ -2457,7 +2457,7 @@
    "url": "/articles/how-a-construction-program-reduces-delays-and-design-conflicts",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 328,
    "words": 2555,
    "schema_blocks": 4,
    "schema_types": [
@@ -2489,7 +2489,7 @@
    "url": "/articles/how-quality-management-in-projects-improves-project-delivery",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 186,
    "words": 2464,
    "schema_blocks": 4,
    "schema_types": [
@@ -2521,7 +2521,7 @@
    "url": "/articles/how-to-choose-a-3d-rendering-company-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 193,
    "words": 2664,
    "schema_blocks": 4,
    "schema_types": [
@@ -2553,7 +2553,7 @@
    "url": "/articles/how-to-choose-custom-home-builders-in-south-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 279,
+   "ttfb_ms": 197,
    "words": 2195,
    "schema_blocks": 4,
    "schema_types": [
@@ -2585,7 +2585,7 @@
    "url": "/articles/how-to-identify-quality-home-builders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 187,
    "words": 2293,
    "schema_blocks": 4,
    "schema_types": [
@@ -2617,7 +2617,7 @@
    "url": "/articles/interior-design-for-property-developers",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 263,
+   "ttfb_ms": 199,
    "words": 2913,
    "schema_blocks": 4,
    "schema_types": [
@@ -2649,7 +2649,7 @@
    "url": "/articles/interior-design-for-property-developers-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 193,
    "words": 2969,
    "schema_blocks": 4,
    "schema_types": [
@@ -2681,7 +2681,7 @@
    "url": "/articles/interior-finishes",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 191,
    "words": 5549,
    "schema_blocks": 4,
    "schema_types": [
@@ -2713,7 +2713,7 @@
    "url": "/articles/interior-finishes-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 271,
+   "ttfb_ms": 197,
    "words": 5650,
    "schema_blocks": 4,
    "schema_types": [
@@ -2745,7 +2745,7 @@
    "url": "/articles/kitchen-renovation-cost-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 189,
    "words": 4551,
    "schema_blocks": 4,
    "schema_types": [
@@ -2777,7 +2777,7 @@
    "url": "/articles/knockdown-rebuild-vs-renovate-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 192,
    "words": 2198,
    "schema_blocks": 4,
    "schema_types": [
@@ -2809,7 +2809,7 @@
    "url": "/articles/landscape-design-melbourne",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 273,
+   "ttfb_ms": 235,
    "words": 2433,
    "schema_blocks": 4,
    "schema_types": [
@@ -2841,7 +2841,7 @@
    "url": "/articles/living-room-trends-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 272,
+   "ttfb_ms": 191,
    "words": 2488,
    "schema_blocks": 5,
    "schema_types": [
@@ -2873,7 +2873,7 @@
    "url": "/articles/luxury-3d-rendering-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 266,
+   "ttfb_ms": 206,
    "words": 1272,
    "schema_blocks": 3,
    "schema_types": [
@@ -2902,7 +2902,7 @@
    "url": "/articles/luxury-home-builders-melbourne-vr-bim",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 269,
+   "ttfb_ms": 207,
    "words": 1971,
    "schema_blocks": 4,
    "schema_types": [
@@ -2934,7 +2934,7 @@
    "url": "/articles/luxury-home-builders-sydney",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 197,
    "words": 1667,
    "schema_blocks": 4,
    "schema_types": [
@@ -2966,7 +2966,7 @@
    "url": "/articles/luxury-home-cinema-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 272,
+   "ttfb_ms": 197,
    "words": 4344,
    "schema_blocks": 4,
    "schema_types": [
@@ -2998,7 +2998,7 @@
    "url": "/articles/modern-house-design-2026-10-trends-shaping-homes",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 221,
    "words": 3202,
    "schema_blocks": 4,
    "schema_types": [
@@ -3030,7 +3030,7 @@
    "url": "/articles/off-the-plan-sales-renders-for-developers",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 245,
    "words": 2274,
    "schema_blocks": 4,
    "schema_types": [
@@ -3062,7 +3062,7 @@
    "url": "/articles/outdoor-fire-pit-table-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 279,
+   "ttfb_ms": 199,
    "words": 2462,
    "schema_blocks": 4,
    "schema_types": [
@@ -3094,7 +3094,7 @@
    "url": "/articles/outdoor-living-alfresco-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 218,
    "words": 2390,
    "schema_blocks": 4,
    "schema_types": [
@@ -3126,7 +3126,7 @@
    "url": "/articles/photorealistic-rendering-melbourne-developers",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 245,
    "words": 4013,
    "schema_blocks": 4,
    "schema_types": [
@@ -3158,7 +3158,7 @@
    "url": "/articles/photorealistic-vs-concept-render",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 261,
+   "ttfb_ms": 193,
    "words": 2552,
    "schema_blocks": 4,
    "schema_types": [
@@ -3190,7 +3190,7 @@
    "url": "/articles/plan-vs-actual-reporting-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 267,
+   "ttfb_ms": 233,
    "words": 2117,
    "schema_blocks": 4,
    "schema_types": [
@@ -3222,7 +3222,7 @@
    "url": "/articles/pre-construction-visualisation-construction-readiness",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 263,
+   "ttfb_ms": 217,
    "words": 1954,
    "schema_blocks": 4,
    "schema_types": [
@@ -3254,7 +3254,7 @@
    "url": "/articles/program-for-construction-estimates-explained",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 218,
    "words": 2005,
    "schema_blocks": 4,
    "schema_types": [
@@ -3286,7 +3286,7 @@
    "url": "/articles/project-251-case-study",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 291,
+   "ttfb_ms": 219,
    "words": 2892,
    "schema_blocks": 4,
    "schema_types": [
@@ -3318,7 +3318,7 @@
    "url": "/articles/project-251-visualisation-overview",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 305,
+   "ttfb_ms": 212,
    "words": 1979,
    "schema_blocks": 4,
    "schema_types": [
@@ -3350,7 +3350,7 @@
    "url": "/articles/project-controls-for-luxury-residential-construction",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 278,
+   "ttfb_ms": 215,
    "words": 2532,
    "schema_blocks": 4,
    "schema_types": [
@@ -3382,7 +3382,7 @@
    "url": "/articles/project-cost-management-using-bim-and-digital-twins",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 299,
+   "ttfb_ms": 220,
    "words": 2629,
    "schema_blocks": 4,
    "schema_types": [
@@ -3414,7 +3414,7 @@
    "url": "/articles/project-management-and-cost-control",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 275,
+   "ttfb_ms": 218,
    "words": 2470,
    "schema_blocks": 4,
    "schema_types": [
@@ -3446,7 +3446,7 @@
    "url": "/articles/project-management-construction-for-luxury-residential-projects",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 308,
+   "ttfb_ms": 203,
    "words": 2239,
    "schema_blocks": 4,
    "schema_types": [
@@ -3478,7 +3478,7 @@
    "url": "/articles/quality-home-builders-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 285,
+   "ttfb_ms": 192,
    "words": 2605,
    "schema_blocks": 4,
    "schema_types": [
@@ -3510,7 +3510,7 @@
    "url": "/articles/residential-bim-modelling-services-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 283,
+   "ttfb_ms": 189,
    "words": 2177,
    "schema_blocks": 4,
    "schema_types": [
@@ -3542,7 +3542,7 @@
    "url": "/articles/residential-bim-modelling-services-australia-upgrade",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 289,
+   "ttfb_ms": 193,
    "words": 2329,
    "schema_blocks": 4,
    "schema_types": [
@@ -3574,7 +3574,7 @@
    "url": "/articles/residential-property-developers-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 274,
+   "ttfb_ms": 188,
    "words": 2258,
    "schema_blocks": 5,
    "schema_types": [
@@ -3606,7 +3606,7 @@
    "url": "/articles/sculpted-decorative-concrete-wall",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 265,
+   "ttfb_ms": 187,
    "words": 2467,
    "schema_blocks": 4,
    "schema_types": [
@@ -3638,7 +3638,7 @@
    "url": "/articles/smart-home-security",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 284,
+   "ttfb_ms": 190,
    "words": 2386,
    "schema_blocks": 4,
    "schema_types": [
@@ -3670,7 +3670,7 @@
    "url": "/articles/step-inside-6-home-design-trends-shaping-australia-in-2026",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 286,
+   "ttfb_ms": 188,
    "words": 1520,
    "schema_blocks": 4,
    "schema_types": [
@@ -3702,7 +3702,7 @@
    "url": "/articles/sustainable-home-energy-comfort",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 277,
+   "ttfb_ms": 187,
    "words": 2536,
    "schema_blocks": 4,
    "schema_types": [
@@ -3734,7 +3734,7 @@
    "url": "/articles/the-best-home-builders-adelaide",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 325,
+   "ttfb_ms": 192,
    "words": 3954,
    "schema_blocks": 4,
    "schema_types": [
@@ -3766,7 +3766,7 @@
    "url": "/articles/the-risk-of-cheap-architectural-renders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 187,
    "words": 1482,
    "schema_blocks": 4,
    "schema_types": [
@@ -3798,7 +3798,7 @@
    "url": "/articles/timber-flooring-composite-decking",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 187,
    "words": 3320,
    "schema_blocks": 4,
    "schema_types": [
@@ -3830,7 +3830,7 @@
    "url": "/articles/virtual-display-home-guide-custom-builders",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 268,
+   "ttfb_ms": 196,
    "words": 1185,
    "schema_blocks": 3,
    "schema_types": [
@@ -3859,7 +3859,7 @@
    "url": "/articles/virtual-reality-home-walkthrough",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 264,
+   "ttfb_ms": 187,
    "words": 3090,
    "schema_blocks": 4,
    "schema_types": [
@@ -3891,7 +3891,7 @@
    "url": "/articles/virtual-reality-in-australia-home-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 262,
+   "ttfb_ms": 186,
    "words": 1883,
    "schema_blocks": 4,
    "schema_types": [
@@ -3923,7 +3923,7 @@
    "url": "/articles/virtual-reality-interior-design",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 267,
+   "ttfb_ms": 190,
    "words": 2190,
    "schema_blocks": 4,
    "schema_types": [
@@ -3955,7 +3955,7 @@
    "url": "/articles/vr-vs-360-in-australian-property-decisions",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 263,
+   "ttfb_ms": 189,
    "words": 2156,
    "schema_blocks": 4,
    "schema_types": [
@@ -3987,7 +3987,7 @@
    "url": "/articles/vr-walkthrough-services-australia",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 277,
+   "ttfb_ms": 187,
    "words": 2340,
    "schema_blocks": 4,
    "schema_types": [
@@ -4019,7 +4019,7 @@
    "url": "/articles/what-is-bim-3d-modeling",
    "group": "articles",
    "status": 200,
-   "ttfb_ms": 267,
+   "ttfb_ms": 196,
    "words": 1512,
    "schema_blocks": 4,
    "schema_types": [
@@ -4051,7 +4051,7 @@
    "url": "/contact",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 270,
+   "ttfb_ms": 231,
    "words": 243,
    "schema_blocks": 1,
    "schema_types": [
@@ -4080,7 +4080,7 @@
    "url": "/faq",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 275,
+   "ttfb_ms": 196,
    "words": 1394,
    "schema_blocks": 1,
    "schema_types": [
@@ -4105,7 +4105,7 @@
    "url": "/interiors",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 289,
+   "ttfb_ms": 242,
    "words": 356,
    "schema_blocks": 1,
    "schema_types": [
@@ -4131,7 +4131,7 @@
    "url": "/model",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 306,
+   "ttfb_ms": 228,
    "words": 362,
    "schema_blocks": 1,
    "schema_types": [
@@ -4158,7 +4158,7 @@
    "url": "/modules",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 312,
+   "ttfb_ms": 233,
    "words": 239,
    "schema_blocks": 1,
    "schema_types": [
@@ -4186,7 +4186,7 @@
    "url": "/prestige",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 303,
+   "ttfb_ms": 253,
    "words": 390,
    "schema_blocks": 1,
    "schema_types": [
@@ -4213,7 +4213,7 @@
    "url": "/privacy-policy",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 319,
+   "ttfb_ms": 270,
    "words": 895,
    "schema_blocks": 1,
    "schema_types": [
@@ -4238,7 +4238,7 @@
    "url": "/projects",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 283,
+   "ttfb_ms": 206,
    "words": 266,
    "schema_blocks": 1,
    "schema_types": [
@@ -4267,7 +4267,7 @@
    "url": "/projects/20-head-street",
    "group": "projects",
    "status": 200,
-   "ttfb_ms": 286,
+   "ttfb_ms": 210,
    "words": 235,
    "schema_blocks": 1,
    "schema_types": [
@@ -4298,7 +4298,7 @@
    "url": "/projects/251-station-st",
    "group": "projects",
    "status": 200,
-   "ttfb_ms": 276,
+   "ttfb_ms": 208,
    "words": 233,
    "schema_blocks": 1,
    "schema_types": [
@@ -4329,7 +4329,7 @@
    "url": "/projects/31-mcilwain-drive",
    "group": "projects",
    "status": 200,
-   "ttfb_ms": 274,
+   "ttfb_ms": 202,
    "words": 230,
    "schema_blocks": 1,
    "schema_types": [
@@ -4360,7 +4360,7 @@
    "url": "/projects/813-clarendon-street",
    "group": "projects",
    "status": 200,
-   "ttfb_ms": 298,
+   "ttfb_ms": 227,
    "words": 239,
    "schema_blocks": 1,
    "schema_types": [
@@ -4391,7 +4391,7 @@
    "url": "/projects/85-commodore-drive",
    "group": "projects",
    "status": 200,
-   "ttfb_ms": 270,
+   "ttfb_ms": 204,
    "words": 243,
    "schema_blocks": 1,
    "schema_types": [
@@ -4422,7 +4422,7 @@
    "url": "/projects/nagambie-project",
    "group": "projects",
    "status": 200,
-   "ttfb_ms": 278,
+   "ttfb_ms": 197,
    "words": 248,
    "schema_blocks": 1,
    "schema_types": [
@@ -4453,7 +4453,7 @@
    "url": "/start-interactive",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 258,
+   "ttfb_ms": 190,
    "words": 51,
    "schema_blocks": 0,
    "schema_types": [],
@@ -4474,7 +4474,7 @@
    "url": "/studio",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 281,
+   "ttfb_ms": 232,
    "words": 651,
    "schema_blocks": 1,
    "schema_types": [
@@ -4501,7 +4501,7 @@
    "url": "/suppliers",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 286,
+   "ttfb_ms": 225,
    "words": 456,
    "schema_blocks": 1,
    "schema_types": [
@@ -4531,7 +4531,7 @@
    "url": "/terms-of-service",
    "group": "core",
    "status": 200,
-   "ttfb_ms": 361,
+   "ttfb_ms": 321,
    "words": 893,
    "schema_blocks": 1,
    "schema_types": [
@@ -4554,22 +4554,9 @@
   }
  ],
  "commentary": {
-  "vi": "Điểm sức khoẻ giữ ở 97, nhưng điểm hiệu năng giảm từ 98 xuống 96 và TTFB trung bình tăng từ 235 lên 290 ms. Ahrefs Site Audit báo 99 điểm với 11 lỗi trên 9 URL, gồm 2 trang 404, 1 redirect hỏng và 4 ảnh quá nặng. Trang /articles/3d-rendering-company-melbourne vẫn trả 308.",
-  "en": "Health holds at 97, but performance slipped from 98 to 96 and mean TTFB rose from 235 to 290 ms. Ahrefs Site Audit scores 99 with 11 errors across 9 URLs, including 2 404 pages, 1 broken redirect and 4 oversized images. /articles/3d-rendering-company-melbourne still returns 308.",
-  "by": "Claude (Mac)",
-  "rating": "ok",
-  "verdict_vi": "Website ổn định, chỉ cần xử lý vài lỗi nhỏ và theo dõi tốc độ phản hồi.",
-  "verdict_en": "The site is stable; a few small errors and response speed need attention.",
-  "actions_vi": [
-   "Sửa 2 trang 404, redirect hỏng và redirect 3XX trong sitemap mà Ahrefs báo",
-   "Nén 4 ảnh quá nặng để kéo TTFB/hiệu năng về mức 98",
-   "Thêm /articles/building-variation-costs-australia vào sitemap"
-  ],
-  "actions_en": [
-   "Fix the 2 404 pages, the broken redirect and the 3XX redirect in the sitemap flagged by Ahrefs",
-   "Compress the 4 oversized images to bring performance back to 98",
-   "Add /articles/building-variation-costs-australia to the sitemap"
-  ]
+  "vi": "health 97 → 97; ttfb_mean 235.3 → 218.5; pages_crawled 141 → 141; words_total 319527 → 319527; orphans 0; thin_pages 10; images_without_alt 0.",
+  "en": "health 97 → 97; ttfb_mean 235.3 → 218.5; pages_crawled 141 → 141; words_total 319527 → 319527; orphans 0; thin_pages 10; images_without_alt 0.",
+  "by": "template"
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4579,12 +4566,12 @@
     "health": 97,
     "sub_scores": {
      "crawlability": 96,
-     "performance": 96,
+     "performance": 99,
      "structured_data": 97,
      "onpage": 99,
      "content": 96
     },
-    "ttfb_mean": 289.5,
+    "ttfb_mean": 218.5,
     "pages_crawled": 141,
     "words_total": 319527,
     "non_200": [
@@ -4602,23 +4589,7 @@
     "linked_not_in_sitemap": [
      "/articles/building-variation-costs-australia",
      "/login"
-    ],
-    "ahrefs_site_audit": {
-     "health": 99,
-     "urls_crawled": 229,
-     "urls_with_errors": 9,
-     "errors": 11,
-     "warnings": 281,
-     "notices": 348,
-     "top_errors": [
-      "404 page (2)",
-      "4XX page (2)",
-      "Page has links to broken page (1)",
-      "Broken redirect (1)",
-      "Image file size too large (4)",
-      "3XX redirect in sitemap (1)"
-     ]
-    }
+    ]
    },
    "previous": {
     "date": "2026-12-03",
@@ -4636,277 +4607,5 @@
    }
   }
  },
- "score_rationale": "Health holds at 97, but performance slipped from 98 to 96 and mean TTFB rose from 235 to 290 ms. Ahrefs Site Audit scores 99 with 11 errors across 9 URLs, including 2 404 pages, 1 broken redirect and 4 oversized images. /articles/3d-rendering-company-melbourne still returns 308.",
- "ahrefs_site_audit": {
-  "crawl": "2026-12-04 (Ahrefs, UTC+7)",
-  "health": 99,
-  "ai_score": 100,
-  "urls_crawled": 229,
-  "urls_total": 824,
-  "urls_with_errors": 9,
-  "urls_without_errors": 818,
-  "errors": 11,
-  "warnings": 281,
-  "notices": 348,
-  "ttfb_slow": 138,
-  "ttfb_too_slow": 65,
-  "http_2xx": 803,
-  "http_3xx": 22,
-  "http_4xx": 2,
-  "issues": [
-   {
-    "group": "Internal pages",
-    "issue": "404 page",
-    "sev": "E",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Internal pages",
-    "issue": "4XX page",
-    "sev": "E",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Indexability",
-    "issue": "Nofollow page",
-    "sev": "W",
-    "urls": 62,
-    "change": 1
-   },
-   {
-    "group": "Indexability",
-    "issue": "Noindex page",
-    "sev": "W",
-    "urls": 62,
-    "change": 1
-   },
-   {
-    "group": "Indexability",
-    "issue": "Noindex and nofollow page",
-    "sev": "N",
-    "urls": 62,
-    "change": 1
-   },
-   {
-    "group": "Links · indexable",
-    "issue": "Page has links to broken page",
-    "sev": "E",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Links · indexable",
-    "issue": "Page has links to redirect",
-    "sev": "W",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Links · indexable",
-    "issue": "Page has nofollow and dofollow incoming internal links",
-    "sev": "N",
-    "urls": 52,
-    "change": 1
-   },
-   {
-    "group": "Links · indexable",
-    "issue": "Page has only one dofollow incoming internal link",
-    "sev": "N",
-    "urls": 13,
-    "change": 0
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has links to broken page",
-    "sev": "W",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has nofollow outgoing internal links",
-    "sev": "N",
-    "urls": 62,
-    "change": 1
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has links to redirect",
-    "sev": "N",
-    "urls": 60,
-    "change": 1
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has nofollow incoming internal links only",
-    "sev": "N",
-    "urls": 49,
-    "change": 1
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Redirected page has no incoming internal links",
-    "sev": "N",
-    "urls": 12,
-    "change": 0
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has nofollow and dofollow incoming internal links",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has only one dofollow incoming internal link",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Redirects",
-    "issue": "Broken redirect",
-    "sev": "E",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Redirects",
-    "issue": "3XX redirect",
-    "sev": "W",
-    "urls": 22,
-    "change": 0
-   },
-   {
-    "group": "Redirects",
-    "issue": "HTTP to HTTPS redirect",
-    "sev": "N",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Content · indexable",
-    "issue": "Low word count",
-    "sev": "W",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Content · indexable",
-    "issue": "Meta description too long",
-    "sev": "W",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Content · indexable",
-    "issue": "Meta description too short",
-    "sev": "W",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Content · indexable",
-    "issue": "Page and SERP titles do not match",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Content · not indexable",
-    "issue": "Meta description tag missing or empty",
-    "sev": "W",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Content · not indexable",
-    "issue": "Multiple H1 tags",
-    "sev": "N",
-    "urls": 27,
-    "change": 1
-   },
-   {
-    "group": "Content · not indexable",
-    "issue": "H1 tag missing or empty",
-    "sev": "N",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Content · not indexable",
-    "issue": "Low word count",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Social tags",
-    "issue": "Open Graph tags missing",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Social tags",
-    "issue": "X (Twitter) card missing",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Usability and performance",
-    "issue": "Not compressed",
-    "sev": "W",
-    "urls": 62,
-    "change": 1
-   },
-   {
-    "group": "Usability and performance",
-    "issue": "Slow page",
-    "sev": "W",
-    "urls": 60,
-    "change": 1
-   },
-   {
-    "group": "Usability and performance",
-    "issue": "HTML file size too large",
-    "sev": "W",
-    "urls": 2,
-    "change": 0
-   },
-   {
-    "group": "Images",
-    "issue": "Image file size too large",
-    "sev": "E",
-    "urls": 4,
-    "change": 0
-   },
-   {
-    "group": "Images · css",
-    "issue": "CSS file size too large",
-    "sev": "W",
-    "urls": 3,
-    "change": 0
-   },
-   {
-    "group": "Sitemaps",
-    "issue": "3XX redirect in sitemap",
-    "sev": "E",
-    "urls": 1,
-    "change": 0
-   },
-   {
-    "group": "Sitemaps",
-    "issue": "Indexable page not in sitemap",
-    "sev": "N",
-    "urls": 1,
-    "change": 0
-   }
-  ],
-  "source": "Ahrefs Site Audit (Chrome on Mac)"
- }
+ "score_rationale": "health 97 → 97; ttfb_mean 235.3 → 218.5; pages_crawled 141 → 141; words_total 319527 → 319527; orphans 0; thin_pages 10; images_without_alt 0."
 }
