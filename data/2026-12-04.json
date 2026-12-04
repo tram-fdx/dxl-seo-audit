@@ -4554,9 +4554,22 @@
   }
  ],
  "commentary": {
-  "vi": "health 97 → 97; ttfb_mean 235.3 → 289.5; pages_crawled 141 → 141; words_total 319527 → 319527; orphans 0; thin_pages 10; images_without_alt 0.",
-  "en": "health 97 → 97; ttfb_mean 235.3 → 289.5; pages_crawled 141 → 141; words_total 319527 → 319527; orphans 0; thin_pages 10; images_without_alt 0.",
-  "by": "template"
+  "vi": "Điểm sức khoẻ giữ ở 97, nhưng điểm hiệu năng giảm từ 98 xuống 96 và TTFB trung bình tăng từ 235 lên 290 ms. Ahrefs Site Audit báo 99 điểm với 11 lỗi trên 9 URL, gồm 2 trang 404, 1 redirect hỏng và 4 ảnh quá nặng. Trang /articles/3d-rendering-company-melbourne vẫn trả 308.",
+  "en": "Health holds at 97, but performance slipped from 98 to 96 and mean TTFB rose from 235 to 290 ms. Ahrefs Site Audit scores 99 with 11 errors across 9 URLs, including 2 404 pages, 1 broken redirect and 4 oversized images. /articles/3d-rendering-company-melbourne still returns 308.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Website ổn định, chỉ cần xử lý vài lỗi nhỏ và theo dõi tốc độ phản hồi.",
+  "verdict_en": "The site is stable; a few small errors and response speed need attention.",
+  "actions_vi": [
+   "Sửa 2 trang 404, redirect hỏng và redirect 3XX trong sitemap mà Ahrefs báo",
+   "Nén 4 ảnh quá nặng để kéo TTFB/hiệu năng về mức 98",
+   "Thêm /articles/building-variation-costs-australia vào sitemap"
+  ],
+  "actions_en": [
+   "Fix the 2 404 pages, the broken redirect and the 3XX redirect in the sitemap flagged by Ahrefs",
+   "Compress the 4 oversized images to bring performance back to 98",
+   "Add /articles/building-variation-costs-australia to the sitemap"
+  ]
  },
  "commentary_input": {
   "report": "Website technical SEO audit",
@@ -4589,7 +4602,23 @@
     "linked_not_in_sitemap": [
      "/articles/building-variation-costs-australia",
      "/login"
-    ]
+    ],
+    "ahrefs_site_audit": {
+     "health": 99,
+     "urls_crawled": 229,
+     "urls_with_errors": 9,
+     "errors": 11,
+     "warnings": 281,
+     "notices": 348,
+     "top_errors": [
+      "404 page (2)",
+      "4XX page (2)",
+      "Page has links to broken page (1)",
+      "Broken redirect (1)",
+      "Image file size too large (4)",
+      "3XX redirect in sitemap (1)"
+     ]
+    }
    },
    "previous": {
     "date": "2026-12-03",
@@ -4607,5 +4636,277 @@
    }
   }
  },
- "score_rationale": "health 97 → 97; ttfb_mean 235.3 → 289.5; pages_crawled 141 → 141; words_total 319527 → 319527; orphans 0; thin_pages 10; images_without_alt 0."
+ "score_rationale": "Health holds at 97, but performance slipped from 98 to 96 and mean TTFB rose from 235 to 290 ms. Ahrefs Site Audit scores 99 with 11 errors across 9 URLs, including 2 404 pages, 1 broken redirect and 4 oversized images. /articles/3d-rendering-company-melbourne still returns 308.",
+ "ahrefs_site_audit": {
+  "crawl": "2026-12-04 (Ahrefs, UTC+7)",
+  "health": 99,
+  "ai_score": 100,
+  "urls_crawled": 229,
+  "urls_total": 824,
+  "urls_with_errors": 9,
+  "urls_without_errors": 818,
+  "errors": 11,
+  "warnings": 281,
+  "notices": 348,
+  "ttfb_slow": 138,
+  "ttfb_too_slow": 65,
+  "http_2xx": 803,
+  "http_3xx": 22,
+  "http_4xx": 2,
+  "issues": [
+   {
+    "group": "Internal pages",
+    "issue": "404 page",
+    "sev": "E",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Internal pages",
+    "issue": "4XX page",
+    "sev": "E",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Indexability",
+    "issue": "Nofollow page",
+    "sev": "W",
+    "urls": 62,
+    "change": 1
+   },
+   {
+    "group": "Indexability",
+    "issue": "Noindex page",
+    "sev": "W",
+    "urls": 62,
+    "change": 1
+   },
+   {
+    "group": "Indexability",
+    "issue": "Noindex and nofollow page",
+    "sev": "N",
+    "urls": 62,
+    "change": 1
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has links to broken page",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has links to redirect",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has nofollow and dofollow incoming internal links",
+    "sev": "N",
+    "urls": 52,
+    "change": 1
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has only one dofollow incoming internal link",
+    "sev": "N",
+    "urls": 13,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has links to broken page",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow outgoing internal links",
+    "sev": "N",
+    "urls": 62,
+    "change": 1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has links to redirect",
+    "sev": "N",
+    "urls": 60,
+    "change": 1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow incoming internal links only",
+    "sev": "N",
+    "urls": 49,
+    "change": 1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Redirected page has no incoming internal links",
+    "sev": "N",
+    "urls": 12,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow and dofollow incoming internal links",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has only one dofollow incoming internal link",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "Broken redirect",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "3XX redirect",
+    "sev": "W",
+    "urls": 22,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "HTTP to HTTPS redirect",
+    "sev": "N",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Low word count",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Meta description too long",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Meta description too short",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Page and SERP titles do not match",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Meta description tag missing or empty",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Multiple H1 tags",
+    "sev": "N",
+    "urls": 27,
+    "change": 1
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "H1 tag missing or empty",
+    "sev": "N",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Low word count",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Social tags",
+    "issue": "Open Graph tags missing",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Social tags",
+    "issue": "X (Twitter) card missing",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "Not compressed",
+    "sev": "W",
+    "urls": 62,
+    "change": 1
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "Slow page",
+    "sev": "W",
+    "urls": 60,
+    "change": 1
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "HTML file size too large",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Images",
+    "issue": "Image file size too large",
+    "sev": "E",
+    "urls": 4,
+    "change": 0
+   },
+   {
+    "group": "Images · css",
+    "issue": "CSS file size too large",
+    "sev": "W",
+    "urls": 3,
+    "change": 0
+   },
+   {
+    "group": "Sitemaps",
+    "issue": "3XX redirect in sitemap",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Sitemaps",
+    "issue": "Indexable page not in sitemap",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   }
+  ],
+  "source": "Ahrefs Site Audit (Chrome on Mac)"
+ }
 }
