@@ -1,6 +1,6 @@
 {
  "description": "Lịch sử audit kỹ thuật SEO theo ngày / Daily technical SEO audit history. Mỗi ngày một data/YYYY-MM-DD.json + bản HTML đóng băng archive/YYYY-MM-DD.html.",
- "latest": "2026-12-06",
+ "latest": "2026-12-07",
  "report": "index.html",
  "site": "dxliving.com",
  "snapshots": [
@@ -668,6 +668,13 @@
    "report": "archive/2026-12-06.html",
    "label_vi": "Sức khoẻ 97, TTFB nhanh hơn, còn 3 trang 404",
    "label_en": "Health 97, faster TTFB, three 404s remain"
+  },
+  {
+   "date": "2026-12-07",
+   "data": "data/2026-12-07.json",
+   "report": "archive/2026-12-07.html",
+   "label_vi": "Health 96 · 148 trang · TTFB TB 297 ms",
+   "label_en": "Health 96 · 148 pages · mean TTFB 297 ms"
   }
  ]
 }
