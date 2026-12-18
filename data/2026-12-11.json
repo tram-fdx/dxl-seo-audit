@@ -4804,21 +4804,21 @@
   }
  ],
  "commentary": {
-  "vi": "Điểm sức khoẻ website là 96, Ahrefs Site Audit chấm 98 với 20 lỗi trên 15 URL. Lỗi chính là 5 trang 404, 4 trang có link tới trang hỏng, 4 ảnh quá nặng và 1 redirect 3XX trong sitemap. Trang /articles/3d-rendering-company-melbourne đang trả về 308. Nên sửa các link hỏng và bỏ URL redirect khỏi sitemap trước.",
-  "en": "Site health is 96 and Ahrefs Site Audit scores 98, with 20 errors across 15 URLs. The main errors are 5 404 pages, 4 pages linking to broken pages, 4 oversized images and 1 3XX redirect in the sitemap. /articles/3d-rendering-company-melbourne returns a 308. Fix the broken links and remove the redirecting URL from the sitemap first.",
+  "vi": "Điểm sức khoẻ kỹ thuật 96/100 trên 148 trang, TTFB trung bình 281 ms; Ahrefs Site Audit cho 98 điểm với 20 lỗi trên 15 URL. Lỗi chính: 5 trang 404, 4 trang có link tới trang hỏng, 1 redirect hỏng và 1 redirect 3XX trong sitemap. Còn 12 trang mỏng và 3 URL có link nhưng chưa nằm trong sitemap. Nên sửa trước 5 trang 404 và các link trỏ tới chúng.",
+  "en": "Technical health is 96/100 across 148 pages, with a mean TTFB of 281 ms; Ahrefs Site Audit scores 98 with 20 errors on 15 URLs. The main errors are 5 404 pages, 4 pages linking to broken pages, 1 broken redirect and 1 3XX redirect in the sitemap. There are still 12 thin pages and 3 linked URLs missing from the sitemap. Fix the 5 404 pages and the links pointing to them first.",
   "by": "Claude (Mac)",
   "rating": "good",
-  "verdict_vi": "Website ở trạng thái tốt (96/98), chỉ còn một nhóm nhỏ lỗi link và ảnh.",
-  "verdict_en": "The site is in good shape (96/98), with only a small set of link and image errors left.",
+  "verdict_vi": "Website khoẻ về kỹ thuật (96 và 98 điểm Ahrefs), chỉ còn một nhóm lỗi link hỏng nhỏ.",
+  "verdict_en": "The site is technically healthy (96, and 98 on Ahrefs), with only a small cluster of broken-link errors left.",
   "actions_vi": [
-   "Sửa hoặc redirect 5 trang 404 và cập nhật 4 trang đang link tới chúng.",
-   "Thay URL /articles/3d-rendering-company-melbourne (308) trong sitemap bằng URL đích.",
-   "Nén 4 ảnh quá nặng và rà 12 trang mỏng."
+   "Sửa hoặc redirect 5 trang 404 và gỡ link hỏng ở 4 trang đang trỏ tới chúng.",
+   "Bỏ URL redirect khỏi sitemap và thêm 2 bài viết đang thiếu trong sitemap.",
+   "Bổ sung nội dung cho 12 trang mỏng, bắt đầu từ trang có lượt xem cao nhất."
   ],
   "actions_en": [
-   "Fix or redirect the 5 404 pages and update the 4 pages linking to them.",
-   "Replace /articles/3d-rendering-company-melbourne (308) in the sitemap with its target URL.",
-   "Compress the 4 oversized images and review the 12 thin pages."
+   "Fix or redirect the 5 404 pages and remove the broken links on the 4 pages pointing to them.",
+   "Drop the redirecting URL from the sitemap and add the 2 articles missing from it.",
+   "Expand the 12 thin pages, starting with the most-viewed ones."
   ]
  },
  "commentary_input": {
@@ -4856,11 +4856,11 @@
     ],
     "ahrefs_site_audit": {
      "health": 98,
-     "urls_crawled": 234,
+     "urls_crawled": 235,
      "urls_with_errors": 15,
      "errors": 20,
-     "warnings": 242,
-     "notices": 294,
+     "warnings": 247,
+     "notices": 300,
      "top_errors": [
       "404 page (5)",
       "4XX page (5)",
@@ -4873,21 +4873,21 @@
    }
   }
  },
- "score_rationale": "Site health is 96 and Ahrefs Site Audit scores 98, with 20 errors across 15 URLs. The main errors are 5 404 pages, 4 pages linking to broken pages, 4 oversized images and 1 3XX redirect in the sitemap. /articles/3d-rendering-company-melbourne returns a 308. Fix the broken links and remove the redirecting URL from the sitemap first.",
+ "score_rationale": "Technical health is 96/100 across 148 pages, with a mean TTFB of 281 ms; Ahrefs Site Audit scores 98 with 20 errors on 15 URLs. The main errors are 5 404 pages, 4 pages linking to broken pages, 1 broken redirect and 1 3XX redirect in the sitemap. There are still 12 thin pages and 3 linked URLs missing from the sitemap. Fix the 5 404 pages and the links pointing to them first.",
  "ahrefs_site_audit": {
-  "crawl": "2026-12-17 (Ahrefs, UTC+7)",
+  "crawl": "2026-12-18 (Ahrefs, UTC+7)",
   "health": 98,
   "ai_score": 100,
-  "urls_crawled": 234,
-  "urls_total": 864,
+  "urls_crawled": 235,
+  "urls_total": 867,
   "urls_with_errors": 15,
-  "urls_without_errors": 852,
+  "urls_without_errors": 855,
   "errors": 20,
-  "warnings": 242,
-  "notices": 294,
-  "ttfb_slow": 152,
-  "ttfb_too_slow": 53,
-  "http_2xx": 840,
+  "warnings": 247,
+  "notices": 300,
+  "ttfb_slow": 149,
+  "ttfb_too_slow": 57,
+  "http_2xx": 843,
   "http_3xx": 22,
   "http_4xx": 5,
   "issues": [
@@ -4909,21 +4909,21 @@
     "group": "Indexability",
     "issue": "Nofollow page",
     "sev": "W",
-    "urls": 51,
+    "urls": 52,
     "change": 1
    },
    {
     "group": "Indexability",
     "issue": "Noindex page",
     "sev": "W",
-    "urls": 51,
+    "urls": 52,
     "change": 1
    },
    {
     "group": "Indexability",
     "issue": "Noindex and nofollow page",
     "sev": "N",
-    "urls": 51,
+    "urls": 52,
     "change": 1
    },
    {
@@ -4944,8 +4944,8 @@
     "group": "Links · indexable",
     "issue": "Page has nofollow and dofollow incoming internal links",
     "sev": "N",
-    "urls": 41,
-    "change": 0
+    "urls": 42,
+    "change": 1
    },
    {
     "group": "Links · indexable",
@@ -4965,21 +4965,21 @@
     "group": "Links · not indexable",
     "issue": "Page has nofollow outgoing internal links",
     "sev": "N",
-    "urls": 51,
+    "urls": 52,
     "change": 1
    },
    {
     "group": "Links · not indexable",
     "issue": "Page has links to redirect",
     "sev": "N",
-    "urls": 50,
+    "urls": 51,
     "change": 1
    },
    {
     "group": "Links · not indexable",
     "issue": "Page has nofollow incoming internal links only",
     "sev": "N",
-    "urls": 40,
+    "urls": 41,
     "change": 1
    },
    {
@@ -5070,7 +5070,7 @@
     "group": "Content · not indexable",
     "issue": "Multiple H1 tags",
     "sev": "N",
-    "urls": 20,
+    "urls": 21,
     "change": 1
    },
    {
@@ -5105,15 +5105,15 @@
     "group": "Usability and performance",
     "issue": "Not compressed",
     "sev": "W",
-    "urls": 51,
+    "urls": 52,
     "change": 1
    },
    {
     "group": "Usability and performance",
     "issue": "Slow page",
     "sev": "W",
-    "urls": 50,
-    "change": 1
+    "urls": 52,
+    "change": 2
    },
    {
     "group": "Usability and performance",
