@@ -693,8 +693,8 @@
   {
    "data": "data/2026-12-23.json",
    "date": "2026-12-23",
-   "label_en": "Health 97 · 155 pages · mean TTFB 234 ms · in-browser crawl",
-   "label_vi": "Health 97 · 155 trang · TTFB TB 234 ms · crawl trong trình duyệt",
+   "label_en": "Health 97/100, five 404 pages remain",
+   "label_vi": "Sức khoẻ 97/100, còn 5 trang 404",
    "report": "index.html"
   }
  ]

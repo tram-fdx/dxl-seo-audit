@@ -5025,21 +5025,21 @@
   }
  ],
  "commentary": {
-  "vi": "Điểm sức khoẻ trang giữ ở 97 (crawl 155 trang trong Chrome, 154 trang trả 200, 1 URL 308 trong sitemap). TTFB trung bình 234.3 ms (hôm qua 235,9), mọi trang dưới 1 giây; số từ không đổi (324,911). Còn 4 link nội bộ trỏ tới URL 404, 11 bài chưa có FAQPage và 13 trang mỏng. Ahrefs Site Audit 98.",
-  "en": "Site health holds at 97 (155 pages crawled in Chrome, 154 return 200, 1 URL returns 308 and is still in the sitemap). Mean TTFB is 234.3 ms (was 235.9), every page is under 1 s; word count is unchanged (324,911). 4 internal links still point to 404 URLs, 11 articles lack FAQPage and 13 pages are thin. Ahrefs Site Audit is 98.",
+  "vi": "Điểm kỹ thuật đạt 97/100, quét 155 trang; Ahrefs chấm 98 và thấy 20 lỗi trên 15 URL. Lỗi cần sửa trước là 5 trang 404 và 4 trang còn liên kết tới trang hỏng. Ngoài ra còn 4 ảnh quá nặng, 1 chuyển hướng hỏng và 1 URL chuyển hướng nằm trong sitemap. 13 trang có nội dung mỏng.",
+  "en": "The technical score is 97/100 across 155 pages; Ahrefs gives 98 and lists 20 errors on 15 URLs. Fix the five 404 pages first, along with the 4 pages still linking to broken ones. There are also 4 oversized images, 1 broken redirect and 1 redirecting URL in the sitemap. 13 pages have thin content.",
   "by": "Claude (Mac)",
   "rating": "good",
-  "verdict_vi": "Kỹ thuật website tốt và ổn định, còn vài link hỏng và 11 bài thiếu FAQPage.",
-  "verdict_en": "Technical health is good and stable, with a few broken internal links and 11 articles still without FAQPage.",
+  "verdict_vi": "Website khoẻ, chỉ còn một nhóm lỗi nhỏ về liên kết và ảnh.",
+  "verdict_en": "The site is healthy, with a small set of link and image errors left.",
   "actions_vi": [
-   "Sửa hoặc gỡ 4 link nội bộ đang trỏ tới URL 404 (/dx-interiors, /dx-studio và 2 bài), và redirect 1 URL 308 trong sitemap.",
-   "Thêm FAQPage cho 11 bài còn thiếu và nén 4 ảnh quá nặng.",
-   "Thêm link nội bộ từ bài liên quan tới 22 bài chỉ được link từ trang hub /articles."
+   "Khôi phục hoặc chuyển hướng 5 trang 404, rồi sửa liên kết trên 4 trang đang trỏ tới trang hỏng.",
+   "Kiểm tra /articles/3d-rendering-company-melbourne (trả về 308): trỏ liên kết và sitemap thẳng tới trang đích.",
+   "Thêm /dx-interiors, /dx-studio và 2 bài viết đang thiếu vào sitemap; nén 4 ảnh quá nặng."
   ],
   "actions_en": [
-   "Fix or remove the 4 internal links that point to 404 URLs (/dx-interiors, /dx-studio and 2 articles) and redirect the 1 URL that returns 308.",
-   "Add FAQPage to the 11 articles still missing it and compress the 4 oversized images.",
-   "Link the 22 articles reachable only from the /articles hub from related articles."
+   "Restore or redirect the five 404 pages, then fix links on the 4 pages pointing to broken ones.",
+   "Check /articles/3d-rendering-company-melbourne (returns 308): point links and the sitemap straight to the final page.",
+   "Add /dx-interiors, /dx-studio and the 2 missing articles to the sitemap; compress the 4 oversized images."
   ]
  },
  "commentary_input": {
@@ -5087,13 +5087,17 @@
      "notices": 283,
      "top_errors": [
       "404 page (5)",
-      "4XX page (5)"
+      "4XX page (5)",
+      "Page has links to broken page (4)",
+      "Broken redirect (1)",
+      "Image file size too large (4)",
+      "3XX redirect in sitemap (1)"
      ]
     }
    }
   }
  },
- "score_rationale": "Site health holds at 97 (155 pages crawled in Chrome, 154 return 200, 1 URL returns 308 and is still in the sitemap). Mean TTFB is 234.3 ms (was 235.9), every page is under 1 s; word count is unchanged (324,911). 4 internal links still point to 404 URLs, 11 articles lack FAQPage and 13 pages are thin. Ahrefs Site Audit is 98.",
+ "score_rationale": "The technical score is 97/100 across 155 pages; Ahrefs gives 98 and lists 20 errors on 15 URLs. Fix the five 404 pages first, along with the 4 pages still linking to broken ones. There are also 4 oversized images, 1 broken redirect and 1 redirecting URL in the sitemap. 13 pages have thin content.",
  "ahrefs_site_audit": {
   "crawl": "2026-12-23 04:33 (Ahrefs, UTC+7)",
   "health": 98,
@@ -5116,74 +5120,262 @@
     "issue": "404 page",
     "sev": "E",
     "urls": 5,
-    "change": null
+    "change": 0
    },
    {
     "group": "Internal pages",
     "issue": "4XX page",
     "sev": "E",
     "urls": 5,
-    "change": null
-   },
-   {
-    "group": "Images",
-    "issue": "Image file size too large",
-    "sev": "E",
-    "urls": 4,
-    "change": null
-   },
-   {
-    "group": "Links · not indexable",
-    "issue": "Page has links to broken page",
-    "sev": "W",
-    "urls": 4,
-    "change": null
-   },
-   {
-    "group": "Redirects",
-    "issue": "Broken redirect",
-    "sev": "E",
-    "urls": 1,
-    "change": null
-   },
-   {
-    "group": "Sitemaps",
-    "issue": "3XX redirect in sitemap",
-    "sev": "E",
-    "urls": 1,
-    "change": null
+    "change": 0
    },
    {
     "group": "Indexability",
     "issue": "Nofollow page",
     "sev": "W",
     "urls": 49,
-    "change": null
+    "change": -1
    },
    {
     "group": "Indexability",
     "issue": "Noindex page",
     "sev": "W",
     "urls": 49,
-    "change": null
+    "change": -1
+   },
+   {
+    "group": "Indexability",
+    "issue": "Noindex and nofollow page",
+    "sev": "N",
+    "urls": 49,
+    "change": -1
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has links to broken page",
+    "sev": "E",
+    "urls": 4,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has links to redirect",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has nofollow and dofollow incoming internal links",
+    "sev": "N",
+    "urls": 40,
+    "change": -1
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has only one dofollow incoming internal link",
+    "sev": "N",
+    "urls": 21,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has links to broken page",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow outgoing internal links",
+    "sev": "N",
+    "urls": 49,
+    "change": -1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has links to redirect",
+    "sev": "N",
+    "urls": 48,
+    "change": -1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow incoming internal links only",
+    "sev": "N",
+    "urls": 38,
+    "change": -1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Redirected page has no incoming internal links",
+    "sev": "N",
+    "urls": 10,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow and dofollow incoming internal links",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has only one dofollow incoming internal link",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "Broken redirect",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "3XX redirect",
+    "sev": "W",
+    "urls": 22,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "HTTP to HTTPS redirect",
+    "sev": "N",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Title too long",
+    "sev": "W",
+    "urls": 6,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Meta description too long",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Low word count",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Meta description too short",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Page and SERP titles do not match",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Meta description tag missing or empty",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Multiple H1 tags",
+    "sev": "N",
+    "urls": 18,
+    "change": -1
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Low word count",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Title too long",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Social tags",
+    "issue": "Open Graph tags missing",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Social tags",
+    "issue": "X (Twitter) card missing",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
    },
    {
     "group": "Usability and performance",
     "issue": "Not compressed",
     "sev": "W",
     "urls": 49,
-    "change": null
+    "change": -1
    },
    {
     "group": "Usability and performance",
     "issue": "Slow page",
     "sev": "W",
     "urls": 48,
-    "change": null
+    "change": -1
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "HTML file size too large",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Images",
+    "issue": "Image file size too large",
+    "sev": "E",
+    "urls": 4,
+    "change": 0
+   },
+   {
+    "group": "Images · css",
+    "issue": "CSS file size too large",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Sitemaps",
+    "issue": "3XX redirect in sitemap",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Sitemaps",
+    "issue": "Indexable page not in sitemap",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
    }
   ],
-  "source": "Ahrefs Site Audit (Chrome on Mac)",
-  "note": "Top-10 issues only were read on 2026-12-23 (Ahrefs overview page); 'change' is null because the day-on-day change column was not read."
+  "source": "Ahrefs Site Audit (Chrome on Mac)"
  },
  "method_note": "Same method as 2026-12-22. Missing alt counts visible <img> only (noscript and tracking pixels excluded). The 10 legacy long-slug URL list is not stored in the previous day file, so that re-fetch was not repeated. The 308 URL is recorded from a redirect:manual fetch (ttfb is the best of 3 manual probes); the other 154 pages are final-URL 200 responses."
 }
