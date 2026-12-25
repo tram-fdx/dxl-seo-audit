@@ -5052,21 +5052,21 @@
   }
  ],
  "commentary": {
-  "vi": "Điểm kỹ thuật 96/100, quét 155 trang (giảm 1 so với hôm qua). TTFB trung bình tăng lên 268.4 ms và 3 trang đo được hơn 1 giây, nhưng đo lại đều dưới 350 ms nên khả năng là đột biến tạm thời. Còn 1 chuyển hướng 308, 13 trang nội dung mỏng và 4 liên kết nội bộ tới trang 404 cùng 1 liên kết sai định dạng mới (natspec.org).",
-  "en": "Technical score is 96/100 across 155 pages (down 1). Mean TTFB rose to 268.4 ms and 3 pages measured above 1 s, but each re-probed under 350 ms, so they look like one-off spikes. Still open: 1 redirecting URL (308), 13 thin pages, 4 internal links to 404 pages and 1 new malformed link (natspec.org).",
+  "vi": "Điểm kỹ thuật 96/100, quét 155 trang. TTFB trung bình 268,4 ms; 3 trang đo được hơn 1 giây nhưng đo lại đều dưới 350 ms, nên khả năng là đột biến tạm thời. Ahrefs chấm 98/100 với 20 lỗi, gồm 5 trang 404, 4 trang chứa liên kết hỏng và 4 ảnh quá nặng; cảnh báo là 242 (ngày 23/12 là 234). Còn 1 chuyển hướng 308, 13 trang nội dung mỏng và 1 liên kết sai định dạng (natspec.org).",
+  "en": "Technical score is 96/100 across 155 pages. Mean TTFB is 268.4 ms; 3 pages measured above 1 s but re-probed under 350 ms, so they look like one-off spikes. Ahrefs scores the site 98/100 with 20 errors, including 5 pages returning 404, 4 pages with broken links and 4 oversized images; warnings are at 242 (234 on 23 Dec). Still open: 1 redirecting URL (308), 13 thin pages and 1 malformed link (natspec.org).",
   "by": "Claude (Mac)",
   "rating": "good",
-  "verdict_vi": "Website vẫn khoẻ; chỉ hiệu năng giảm nhẹ vì vài đột biến TTFB.",
-  "verdict_en": "The site is still healthy; performance dipped slightly on a few TTFB spikes.",
+  "verdict_vi": "Website vẫn khoẻ; việc còn lại chủ yếu là liên kết hỏng và ảnh nặng.",
+  "verdict_en": "The site is still healthy; what remains is mostly broken links and heavy images.",
   "actions_vi": [
-   "Sửa hoặc chuyển hướng 4 liên kết nội bộ trỏ tới trang 404 và sửa liên kết sai định dạng /articles/.%20https://natspec.org.",
-   "Theo dõi TTFB của 3 trang chậm (home-cinema-cost-australia, 3d-rendering-adelaide, residential-property-developers-adelaide) ở lần quét sau.",
-   "Thêm FAQPage cho 11 bài còn thiếu."
+   "Sửa liên kết trên 4 trang đang trỏ tới trang hỏng và liên kết sai định dạng /articles/.%20https://natspec.org.",
+   "Nén 4 ảnh bị Ahrefs báo quá nặng và bỏ 1 URL chuyển hướng khỏi sitemap.",
+   "Theo dõi TTFB của 3 trang chậm (home-cinema-cost-australia, 3d-rendering-adelaide, residential-property-developers-adelaide) và thêm FAQPage cho 11 bài còn thiếu."
   ],
   "actions_en": [
-   "Fix or redirect the 4 internal links to 404 pages and correct the malformed link /articles/.%20https://natspec.org.",
-   "Watch TTFB on the 3 slow pages (home-cinema-cost-australia, 3d-rendering-adelaide, residential-property-developers-adelaide) in the next crawl.",
-   "Add FAQPage markup to the 11 articles still missing it."
+   "Fix the links on the 4 pages pointing to broken pages and the malformed link /articles/.%20https://natspec.org.",
+   "Compress the 4 images Ahrefs flags as too large and remove 1 redirecting URL from the sitemap.",
+   "Watch TTFB on the 3 slow pages (home-cinema-cost-australia, 3d-rendering-adelaide, residential-property-developers-adelaide) and add FAQPage markup to the 11 articles still missing it."
   ]
  },
  "commentary_input": {
@@ -5109,7 +5109,18 @@
     "ahrefs_site_audit": {
      "health": 98,
      "urls_crawled": 234,
-     "urls_with_errors": 15
+     "urls_with_errors": 15,
+     "errors": 20,
+     "warnings": 242,
+     "notices": 294,
+     "top_errors": [
+      "404 page (5)",
+      "4XX page (5)",
+      "Page has links to broken page (4)",
+      "Broken redirect (1)",
+      "Image file size too large (4)",
+      "3XX redirect in sitemap (1)"
+     ]
     }
    },
    "previous": {
@@ -5154,18 +5165,285 @@
    }
   }
  },
- "score_rationale": "Health 96 (raw 96.15): crawlability 95 and structured data 97 / on-page 99 / content 96 held at the 2026-12-23 level (same 154/155 200s, 1 x 308, 0 orphans, 91.7% FAQPage, 0 missing alt, 13 thin pages); performance 95 (-2): mean TTFB rose to 268.4 ms (from 234.3) and 3 pages crawled at 1.5-1.9 s, although each re-probed at 180-343 ms, so the drop is held small.",
+ "score_rationale": "Technical score is 96/100 across 155 pages. Mean TTFB is 268.4 ms; 3 pages measured above 1 s but re-probed under 350 ms, so they look like one-off spikes. Ahrefs scores the site 98/100 with 20 errors, including 5 pages returning 404, 4 pages with broken links and 4 oversized images; warnings are at 242 (234 on 23 Dec). Still open: 1 redirecting URL (308), 13 thin pages and 1 malformed link (natspec.org).",
  "ahrefs_site_audit": {
-  "crawl": "2026-12-25 04:31 (Ahrefs web, Site Audit list)",
+  "crawl": "2026-12-25 04:31 (Ahrefs, UTC+7)",
   "health": 98,
   "ai_score": 100,
   "urls_crawled": 234,
+  "urls_total": 868,
   "urls_with_errors": 15,
-  "errors": null,
-  "warnings": null,
-  "notices": null,
-  "issues": [],
-  "note": "Only the project-list headline (health 98%, AI 100%, 234 URLs crawled, 15 URLs with errors) was read today; the issue breakdown was not opened, so issue counts are null rather than carried from 2026-12-23."
+  "urls_without_errors": 853,
+  "errors": 20,
+  "warnings": 242,
+  "notices": 294,
+  "ttfb_slow": 148,
+  "ttfb_too_slow": 57,
+  "http_2xx": 841,
+  "http_3xx": 22,
+  "http_4xx": 5,
+  "issues": [
+   {
+    "group": "Internal pages",
+    "issue": "404 page",
+    "sev": "E",
+    "urls": 5,
+    "change": 0
+   },
+   {
+    "group": "Internal pages",
+    "issue": "4XX page",
+    "sev": "E",
+    "urls": 5,
+    "change": 0
+   },
+   {
+    "group": "Indexability",
+    "issue": "Nofollow page",
+    "sev": "W",
+    "urls": 51,
+    "change": 1
+   },
+   {
+    "group": "Indexability",
+    "issue": "Noindex page",
+    "sev": "W",
+    "urls": 51,
+    "change": 1
+   },
+   {
+    "group": "Indexability",
+    "issue": "Noindex and nofollow page",
+    "sev": "N",
+    "urls": 51,
+    "change": 1
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has links to broken page",
+    "sev": "E",
+    "urls": 4,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has links to redirect",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has nofollow and dofollow incoming internal links",
+    "sev": "N",
+    "urls": 41,
+    "change": 0
+   },
+   {
+    "group": "Links · indexable",
+    "issue": "Page has only one dofollow incoming internal link",
+    "sev": "N",
+    "urls": 21,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has links to broken page",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow outgoing internal links",
+    "sev": "N",
+    "urls": 51,
+    "change": 1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has links to redirect",
+    "sev": "N",
+    "urls": 50,
+    "change": 1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow incoming internal links only",
+    "sev": "N",
+    "urls": 40,
+    "change": 1
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Redirected page has no incoming internal links",
+    "sev": "N",
+    "urls": 10,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has nofollow and dofollow incoming internal links",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Links · not indexable",
+    "issue": "Page has only one dofollow incoming internal link",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "Broken redirect",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "3XX redirect",
+    "sev": "W",
+    "urls": 22,
+    "change": 0
+   },
+   {
+    "group": "Redirects",
+    "issue": "HTTP to HTTPS redirect",
+    "sev": "N",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Title too long",
+    "sev": "W",
+    "urls": 6,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Meta description too long",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Low word count",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Meta description too short",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · indexable",
+    "issue": "Page and SERP titles do not match",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Meta description tag missing or empty",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Multiple H1 tags",
+    "sev": "N",
+    "urls": 20,
+    "change": 1
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Low word count",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Content · not indexable",
+    "issue": "Title too long",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Social tags",
+    "issue": "Open Graph tags missing",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Social tags",
+    "issue": "X (Twitter) card missing",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "Not compressed",
+    "sev": "W",
+    "urls": 51,
+    "change": 1
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "Slow page",
+    "sev": "W",
+    "urls": 50,
+    "change": 1
+   },
+   {
+    "group": "Usability and performance",
+    "issue": "HTML file size too large",
+    "sev": "W",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Images",
+    "issue": "Image file size too large",
+    "sev": "E",
+    "urls": 4,
+    "change": 0
+   },
+   {
+    "group": "Images · css",
+    "issue": "CSS file size too large",
+    "sev": "W",
+    "urls": 2,
+    "change": 0
+   },
+   {
+    "group": "Sitemaps",
+    "issue": "3XX redirect in sitemap",
+    "sev": "E",
+    "urls": 1,
+    "change": 0
+   },
+   {
+    "group": "Sitemaps",
+    "issue": "Indexable page not in sitemap",
+    "sev": "N",
+    "urls": 1,
+    "change": 0
+   }
+  ],
+  "source": "Ahrefs Site Audit (Chrome on Mac)"
  },
  "method_note": "Same crawl method as 2026-12-23 (in-browser fetch, 15 s abort, DOMParser; missing alt counts visible img only, noscript/tracking pixels excluded). Redirect status 308 is inferred from fetch redirected=true (final URL /articles/3d-rendering-melbourne-pre-construction-planning). Link graph computed in-page for orphans/hub-only. The 10 legacy long-slug URL list is not stored in the previous day file, so that re-fetch was not repeated. Overlay and homepage tag checks are not part of this audit.",
  "score_rationale_vi": null

@@ -700,8 +700,8 @@
   {
    "data": "data/2026-12-25.json",
    "date": "2026-12-25",
-   "label_en": "Health 96/100 · 155 pages · mean TTFB 268 ms (3 transient spikes)",
-   "label_vi": "Sức khoẻ 96/100 · 155 trang · TTFB TB 268 ms (3 đột biến tạm thời)",
+   "label_en": "Healthy at 96/100; 5 pages returning 404 to fix",
+   "label_vi": "Website khoẻ, 96/100; còn 5 trang 404 cần sửa",
    "report": "index.html"
   }
  ]
