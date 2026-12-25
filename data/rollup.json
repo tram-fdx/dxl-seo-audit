@@ -1,13 +1,13 @@
 {
  "derived": true,
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-25",
  "grain_legend": {
   "day": "The measurement for that exact day. Can be summed over a range.",
   "state": "A state metric at scan time. Average or take the end value, never sum.",
   "window28": "A rolling 28-day window snapshot. Cannot be summed (days overlap) — compare start vs end and draw the trend."
  },
  "kind": "rollup",
- "scanned_count": 99,
+ "scanned_count": 100,
  "scanned_days": [
   "2026-07-27",
   "2026-07-28",
@@ -107,14 +107,15 @@
   "2026-12-07",
   "2026-12-11",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-25"
  ],
  "series": {
   "content": {
    "grain": "state",
    "label": "Content",
-   "measured": 99,
-   "of_days": 99,
+   "measured": 100,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -510,6 +511,10 @@
     },
     {
      "d": "2026-12-23",
+     "v": 96
+    },
+    {
+     "d": "2026-12-25",
      "v": 96
     }
    ]
@@ -517,8 +522,8 @@
   "crawlability": {
    "grain": "state",
    "label": "Crawlability",
-   "measured": 99,
-   "of_days": 99,
+   "measured": 100,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -915,14 +920,18 @@
     {
      "d": "2026-12-23",
      "v": 95
+    },
+    {
+     "d": "2026-12-25",
+     "v": 95
     }
    ]
   },
   "health": {
    "grain": "state",
    "label": "Health score",
-   "measured": 99,
-   "of_days": 99,
+   "measured": 100,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -1319,14 +1328,18 @@
     {
      "d": "2026-12-23",
      "v": 97
+    },
+    {
+     "d": "2026-12-25",
+     "v": 96
     }
    ]
   },
   "onpage": {
    "grain": "state",
    "label": "On-page / Meta",
-   "measured": 99,
-   "of_days": 99,
+   "measured": 100,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -1723,14 +1736,18 @@
     {
      "d": "2026-12-23",
      "v": 99
+    },
+    {
+     "d": "2026-12-25",
+     "v": 99
     }
    ]
   },
   "pages_crawled": {
    "grain": "state",
    "label": "Pages crawled",
-   "measured": 98,
-   "of_days": 99,
+   "measured": 99,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -2123,14 +2140,18 @@
     {
      "d": "2026-12-23",
      "v": 155
+    },
+    {
+     "d": "2026-12-25",
+     "v": 155
     }
    ]
   },
   "performance": {
    "grain": "state",
    "label": "Performance / TTFB",
-   "measured": 99,
-   "of_days": 99,
+   "measured": 100,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -2527,14 +2548,18 @@
     {
      "d": "2026-12-23",
      "v": 97
+    },
+    {
+     "d": "2026-12-25",
+     "v": 95
     }
    ]
   },
   "sitemap_urls": {
    "grain": "state",
    "label": "Sitemap — URLs",
-   "measured": 95,
-   "of_days": 99,
+   "measured": 96,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -2915,14 +2940,18 @@
     {
      "d": "2026-12-23",
      "v": 156
+    },
+    {
+     "d": "2026-12-25",
+     "v": 156
     }
    ]
   },
   "structured_data": {
    "grain": "state",
    "label": "Structured data",
-   "measured": 99,
-   "of_days": 99,
+   "measured": 100,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-07-27",
@@ -3319,14 +3348,18 @@
     {
      "d": "2026-12-23",
      "v": 97
+    },
+    {
+     "d": "2026-12-25",
+     "v": 97
     }
    ]
   },
   "ttfb_mean_ms": {
    "grain": "state",
    "label": "TTFB mean (ms)",
-   "measured": 88,
-   "of_days": 99,
+   "measured": 89,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-08-12",
@@ -3679,14 +3712,18 @@
     {
      "d": "2026-12-23",
      "v": 234.3
+    },
+    {
+     "d": "2026-12-25",
+     "v": 268.4
     }
    ]
   },
   "ttfb_median_ms": {
    "grain": "state",
    "label": "TTFB median (ms)",
-   "measured": 71,
-   "of_days": 99,
+   "measured": 72,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-09-09",
@@ -3971,14 +4008,18 @@
     {
      "d": "2026-12-23",
      "v": 196
+    },
+    {
+     "d": "2026-12-25",
+     "v": 195
     }
    ]
   },
   "words_total": {
    "grain": "state",
    "label": "Total words",
-   "measured": 74,
-   "of_days": 99,
+   "measured": 75,
+   "of_days": 100,
    "points": [
     {
      "d": "2026-09-04",
@@ -4274,6 +4315,10 @@
     },
     {
      "d": "2026-12-23",
+     "v": 324911
+    },
+    {
+     "d": "2026-12-25",
      "v": 324911
     }
    ]
